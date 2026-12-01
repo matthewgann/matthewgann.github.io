@@ -1,6 +1,6 @@
 ---
 title: Keep Preaching to the Choir
-date: 2026-11-30
+date: 2026-12-01
 excerpt: >-
   I’m from the South. I can't tell you how many times I've been in
   conversations, usually after making a rather impassioned point about
