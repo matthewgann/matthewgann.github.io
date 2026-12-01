@@ -15,6 +15,7 @@ excerpt: >-
   The more I think about it, though, the more I question why we feel the need to
   apologize. I think we need to spend more time preaching to the choir.
 image: /matthew-church.jpg
+imageAlt: Matthew, his sister, and his cousins.
 imagePosition: center
 draft: false
 ---
